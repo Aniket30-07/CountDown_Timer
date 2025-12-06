@@ -1,0 +1,211 @@
+body {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.timer-wrapper {
+    background: linear-gradient(145deg, #2d3250 0%, #1f2937 100%);
+    width: 350px;
+    margin: 20px;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    border: 1px solid #3d4461;
+}
+
+.timer-title {
+    color: #64ffda;
+    font-size: 28px;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px rgba(100, 255, 218, 0.3);
+}
+
+.timer-subtitle {
+    color: #a8b2d1;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.input-field {
+    background-color: #1a1f35;
+    color: #e0e7ff;
+    border: 2px solid #3d4461;
+    padding: 12px;
+    font-size: 18px;
+    width: 80%;
+    border-radius: 10px;
+    outline: none;
+    transition: all 0.3s;
+}
+
+.input-field:focus {
+    border-color: #64ffda;
+    box-shadow: 0 0 10px rgba(100, 255, 218, 0.3);
+}
+
+.button-group {
+    margin: 25px 0;
+}
+
+.timer-button {
+    background: linear-gradient(145deg, #64ffda 0%, #4db8a8 100%);
+    color: #1a1a2e;
+    padding: 12px 25px;
+    margin: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    transition: all 0.3s;
+    box-shadow: 0 4px 15px rgba(100, 255, 218, 0.3);
+}
+
+.timer-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(100, 255, 218, 0.5);
+}
+
+.timer-button:active {
+    transform: translateY(0);
+}
+
+.timer-button.stop-btn {
+    background: linear-gradient(145deg, #ff6b6b 0%, #ee5a52 100%);
+    box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+}
+
+.timer-button.stop-btn:hover {
+    box-shadow: 0 6px 20px rgba(255, 107, 107, 0.5);
+}
+
+.timer-button.reset-btn {
+    background: linear-gradient(145deg, #a8b2d1 0%, #8892b0 100%);
+    box-shadow: 0 4px 15px rgba(168, 178, 209, 0.3);
+}
+
+.timer-button.reset-btn:hover {
+    box-shadow: 0 6px 20px rgba(168, 178, 209, 0.5);
+}
+
+.time-display {
+    font-size: 60px;
+    color: #64ffda;
+    margin-top: 20px;
+    text-shadow: 0 0 20px rgba(100, 255, 218, 0.5);
+    font-weight: bold;
+}
+
+/* Media Queries for Responsive Design */
+
+/* Tablets (Portrait and Landscape) */
+@media screen and (max-width: 768px) {
+    .timer-wrapper {
+        width: 90%;
+        max-width: 400px;
+        padding: 35px 25px;
+        margin: 15px;
+    }
+
+    .timer-title {
+        font-size: 26px;
+    }
+
+    .timer-subtitle {
+        font-size: 15px;
+    }
+
+    .input-field {
+        font-size: 17px;
+        padding: 11px;
+        width: 85%;
+    }
+
+    .timer-button {
+        padding: 11px 22px;
+        font-size: 15px;
+    }
+
+    .time-display {
+        font-size: 55px;
+    }
+}
+
+/* Mobile Phones (Portrait) */
+@media screen and (max-width: 480px) {
+    .timer-wrapper {
+        width: 90%;
+        padding: 30px 20px;
+        margin: 10px;
+    }
+
+    .timer-title {
+        font-size: 24px;
+        margin-bottom: 8px;
+    }
+
+    .timer-subtitle {
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+
+    .input-field {
+        font-size: 16px;
+        padding: 10px;
+        width: 90%;
+    }
+
+    .button-group {
+        margin: 20px 0;
+    }
+
+    .timer-button {
+        padding: 10px 18px;
+        font-size: 14px;
+        margin: 4px;
+    }
+
+    .time-display {
+        font-size: 48px;
+        margin-top: 15px;
+    }
+}
+
+/* Small Mobile Phones */
+@media screen and (max-width: 360px) {
+    .timer-wrapper {
+        width: 95%;
+        padding: 25px 15px;
+    }
+
+    .timer-title {
+        font-size: 22px;
+    }
+
+    .timer-subtitle {
+        font-size: 13px;
+    }
+
+    .input-field {
+        font-size: 15px;
+        padding: 9px;
+        width: 92%;
+    }
+
+    .timer-button {
+        padding: 9px 15px;
+        font-size: 13px;
+        margin: 3px;
+    }
+
+    .time-display {
+        font-size: 42px;
+    }
+}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Countdown Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="timer-wrapper">
+        <h1 class="timer-title">Countdown Timer</h1>
+        <p class="timer-subtitle">Enter seconds:</p>
+        <input type="number" class="input-field" id="timeInput" placeholder="0">
+        <div class="button-group">
+            <button class="timer-button" onclick="startCountdown()">Start</button>
+            <button class="timer-button stop-btn" onclick="stopCountdown()">Stop</button>
+            <button class="timer-button reset-btn" onclick="resetCountdown()">Reset</button>
+        </div>
+        <h2 class="time-display" id="timeDisplay">0</h2>
+
+        <audio id="alertSound" src="https://actions.google.com/sounds/v1/alarms/digital_watch_alarm_long.ogg"></audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
